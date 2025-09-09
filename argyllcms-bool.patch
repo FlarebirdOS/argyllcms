@@ -1,0 +1,25 @@
+diff -Nuar a/numlib/dnsq.c b/numlib/dnsq.c
+--- a/numlib/dnsq.c	2025-09-09 22:28:09.255811014 +0800
++++ b/numlib/dnsq.c	2025-09-09 22:28:26.918326077 +0800
+@@ -15,7 +15,8 @@
+ 
+ #undef DEBUG
+ 
+-typedef long int bool;
++#include <stdbool.h>
++
+ #ifndef TRUE
+ # define FALSE (0)
+ # define TRUE (!FALSE)
+diff -Nuar a/rspl/c1df.c b/rspl/c1df.c
+--- a/rspl/c1df.c	2025-09-09 23:45:05.323590589 +0800
++++ b/rspl/c1df.c	2025-09-09 23:45:38.799831150 +0800
+@@ -34,7 +34,7 @@
+ #include "plot.h"
+ #include "ui.h"
+ 
+-double lin();
++double lin(double x, double xa[], double ya[], int n);
+ void usage(void);
+ 
+ #define TRIALS 15	/* Number of random trials */
